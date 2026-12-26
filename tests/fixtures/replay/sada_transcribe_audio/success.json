@@ -1,0 +1,10 @@
+{
+  "kind": "success",
+  "payload": {
+    "cleaned_transcript": "هذا نص منظف محفوظ عبر Replay لاختبار مسار صدى دون أي استدعاء شبكة.",
+    "detected_topics": ["موضوع Replay"],
+    "important_terms": ["مصطلح Replay"],
+    "warnings": []
+  },
+  "usage": {"input_tokens": 150, "output_tokens": 90, "total_tokens": 240}
+}
